@@ -1,0 +1,23 @@
+CyberTwin 2.0
+
+Double-click Start CyberTwin.cmd in this folder.
+Keep the terminal open while using http://127.0.0.1:8765/
+On first launch, allow time for local setup. Python 3.14 x64 is required.
+No separate frontend install is needed to run the dashboard.
+
+Open Companies to add or import a company. Download the Excel, CSV or JSON
+template, upload the filled file, review it and click Save company.
+Edit workflows from Digital twin. Open Analytics for company results or
+choose Benchmarks for the 450 example cases. Use the ? icons for definitions.
+Use anonymised data. OneDrive may sync the local database in this folder.
+
+frontend      React interface, TypeScript source and production build
+backend       FastAPI, optimisation, saved history and tests
+datasets      Three synthetic organisations and generator
+experiments   Benchmark results and reproducible experiment
+reports       Sample exported report
+docs          Guides, original presentation and project archive
+scripts       Offline setup packages
+
+See README.md for development instructions and the new file layout.
+Use the root launcher, not the original ZIP in docs/archive.
