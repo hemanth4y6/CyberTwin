@@ -1,0 +1,167 @@
+@import "tailwindcss/theme" layer(theme);
+@import "tailwindcss/utilities" layer(utilities);
+@source "../";
+button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.lucide {
+  stroke-width: 1.8;
+}
+h2.spend {
+  font-size: 28px;
+  letter-spacing: -0.035em;
+}
+.graph.canvas {
+  display: block;
+  min-height: clamp(320px, 26vw, 470px);
+  height: 1px;
+  background:
+    radial-gradient(ellipse at center, #12303e88, transparent 68%),
+    radial-gradient(#253548 0.75px, transparent 1px) center/18px 18px,
+    #0d1621;
+}
+.graph.large {
+  min-height: 425px;
+}
+.nodebox {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+}
+.graph .dep {
+  left: 50%;
+  top: 50%;
+  width: 39px;
+  height: 39px;
+  border-radius: 11px;
+}
+.graph .dep span {
+  font-size: 12px;
+}
+.nodebox .react-flow__handle {
+  opacity: 0;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  right: auto;
+  pointer-events: none;
+}
+.rootLabel {
+  position: absolute;
+  white-space: nowrap;
+  top: 100%;
+  font-size: 13px;
+  font-weight: 620;
+}
+.nodebox > svg {
+  filter: drop-shadow(0 0 14px #00d7cc24);
+}
+.roleDot {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: color-mix(in srgb, currentColor 10%, transparent);
+}
+.roleDot i {
+  background: #0d202b;
+  width: 17px;
+  height: 17px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1.4px solid;
+}
+.roleDot i:after {
+  content: "";
+  background: currentColor;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+}
+.roleDot:hover,
+.react-flow__node:focus .roleDot {
+  box-shadow: 0 0 12px currentColor;
+}
+.graph .react-flow__node {
+  cursor: pointer;
+}
+.graph .react-flow__attribution {
+  background: none;
+  font-size: 9px;
+}
+.graph .react-flow__attribution a {
+  color: #7a95ab;
+}
+.graph .react-flow__controls-button {
+  background: #142438;
+  color: #b0c7da;
+  border-color: #24364a;
+}
+.graph .react-flow__controls-button:hover {
+  background: #25425c;
+}
+.severity-ring {
+  position: relative;
+  width: clamp(175px, 14vw, 218px);
+  aspect-ratio: 1;
+  margin: auto;
+  display: grid;
+  place-items: center;
+}
+.severity-ring > .recharts-responsive-container {
+  position: absolute;
+  inset: 0;
+}
+.severity-ring > div:last-child {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: none;
+  z-index: 1;
+  font-size: 12px;
+  color: var(--muted);
+}
+.severity-ring strong {
+  color: white;
+  font-size: 35px;
+  line-height: 1.2;
+}
+.severity-ring .recharts-sector {
+  cursor: pointer;
+}
+.react-flow__controls-button svg {
+  fill: currentColor;
+}
+@media (max-width: 990px) {
+  .graph.canvas {
+    min-height: clamp(250px, 41vw, 360px);
+  }
+  .graph.large {
+    min-height: 340px;
+  }
+}
+@media (max-width: 620px) {
+  .graph.canvas {
+    min-height: clamp(188px, 42vw, 260px);
+  }
+  .graph.large {
+    min-height: 270px;
+  }
+  .severity-ring {
+    width: 130px;
+  }
+  .severity-ring strong {
+    font-size: 27px;
+  }
+  .graph .dep span {
+    font-size: 15px;
+  }
+  .rootLabel {
+    font-size: 16px;
+  }
+}
