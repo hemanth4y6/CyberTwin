@@ -1,0 +1,128 @@
+{
+  "baseline": {
+    "plan": [],
+    "cost": 0,
+    "remaining": [
+      "V01",
+      "V02",
+      "V03"
+    ],
+    "resolved": [],
+    "removed": [],
+    "missing": [],
+    "score": 18,
+    "value": 18,
+    "blocked": [],
+    "optional": [],
+    "unmet": [],
+    "valid": true,
+    "ms": 0.023
+  },
+  "greedy": {
+    "plan": [
+      "A"
+    ],
+    "cost": 4000,
+    "remaining": [
+      "V02",
+      "V03"
+    ],
+    "resolved": [
+      "V01"
+    ],
+    "removed": [
+      "V01"
+    ],
+    "missing": [],
+    "score": 10,
+    "value": 10,
+    "blocked": [],
+    "optional": [],
+    "unmet": [],
+    "valid": true,
+    "status": "Heuristic",
+    "ms": 0.116
+  },
+  "solver": {
+    "plan": [
+      "B",
+      "C"
+    ],
+    "cost": 6000,
+    "remaining": [
+      "V01"
+    ],
+    "resolved": [
+      "V02",
+      "V03"
+    ],
+    "removed": [
+      "V02",
+      "V03"
+    ],
+    "missing": [],
+    "score": 8,
+    "value": 8,
+    "blocked": [],
+    "optional": [],
+    "unmet": [],
+    "valid": true,
+    "status": "Optimal",
+    "ms": 7.267
+  },
+  "exact": {
+    "plan": [
+      "B",
+      "C"
+    ],
+    "cost": 6000,
+    "remaining": [
+      "V01"
+    ],
+    "resolved": [
+      "V02",
+      "V03"
+    ],
+    "removed": [
+      "V02",
+      "V03"
+    ],
+    "missing": [],
+    "score": 8,
+    "value": 8,
+    "blocked": [],
+    "optional": [],
+    "unmet": [],
+    "valid": true,
+    "status": "Optimal",
+    "ms": 0.061
+  },
+  "manual": {
+    "plan": [
+      "D"
+    ],
+    "cost": 2000,
+    "remaining": [
+      "V02",
+      "V03"
+    ],
+    "resolved": [
+      "V01"
+    ],
+    "removed": [
+      "P01",
+      "V01"
+    ],
+    "missing": [
+      "P01"
+    ],
+    "score": 10,
+    "value": 10,
+    "blocked": [
+      "Release payroll"
+    ],
+    "optional": [],
+    "unmet": [],
+    "valid": false
+  }
+}
