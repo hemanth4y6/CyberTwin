@@ -1,0 +1,141 @@
+{
+  "id": "demo",
+  "name": "Payroll demo",
+  "revision": 1,
+  "seed": 0,
+  "budget": 6000,
+  "roles": [
+    {
+      "name": "Payroll officer",
+      "dept": "Finance",
+      "icon": "landmark"
+    },
+    {
+      "name": "Analyst",
+      "dept": "Operations",
+      "icon": "boxes"
+    },
+    {
+      "name": "Intern",
+      "dept": "People",
+      "icon": "users"
+    },
+    {
+      "name": "Sales rep",
+      "dept": "Sales",
+      "icon": "chart-no-axes-combined"
+    }
+  ],
+  "services": [
+    "Payroll",
+    "Reports",
+    "HR records"
+  ],
+  "permissions": [
+    {
+      "id": "P01",
+      "role": "Payroll officer",
+      "service": "Payroll",
+      "action": "approve",
+      "weight": 0,
+      "current": true,
+      "approved": true
+    },
+    {
+      "id": "P02",
+      "role": "Analyst",
+      "service": "Reports",
+      "action": "read",
+      "weight": 0,
+      "current": true,
+      "approved": true
+    },
+    {
+      "id": "V01",
+      "role": "Intern",
+      "service": "Payroll",
+      "action": "read",
+      "weight": 8,
+      "current": true,
+      "approved": false
+    },
+    {
+      "id": "V02",
+      "role": "Sales rep",
+      "service": "HR records",
+      "action": "export",
+      "weight": 5,
+      "current": true,
+      "approved": false
+    },
+    {
+      "id": "V03",
+      "role": "Intern",
+      "service": "Reports",
+      "action": "edit",
+      "weight": 5,
+      "current": true,
+      "approved": false
+    }
+  ],
+  "tasks": [
+    {
+      "name": "Release payroll",
+      "needs": [
+        "P01"
+      ],
+      "mandatory": true
+    },
+    {
+      "name": "Prepare monthly report",
+      "needs": [
+        "P02"
+      ],
+      "mandatory": true
+    }
+  ],
+  "controls": [
+    {
+      "id": "A",
+      "name": "Limit intern payroll reading",
+      "cost": 4000,
+      "removes": [
+        "V01"
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Limit sales exports of HR records",
+      "cost": 3000,
+      "removes": [
+        "V02"
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Limit intern report editing",
+      "cost": 3000,
+      "removes": [
+        "V03"
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Broad payroll reset",
+      "cost": 2000,
+      "removes": [
+        "V01",
+        "P01"
+      ]
+    },
+    {
+      "id": "E",
+      "name": "Combined payroll and HR review",
+      "cost": 8000,
+      "removes": [
+        "V01",
+        "V02"
+      ]
+    }
+  ]
+}

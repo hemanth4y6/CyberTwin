@@ -1,0 +1,695 @@
+{
+  "id": "nova",
+  "name": "Nova Studio",
+  "seed": 17,
+  "revision": 1,
+  "budget": 12000,
+  "roles": [
+    {
+      "name": "Accountant",
+      "dept": "Finance",
+      "icon": "landmark"
+    },
+    {
+      "name": "Payroll officer",
+      "dept": "Finance",
+      "icon": "landmark"
+    },
+    {
+      "name": "Treasurer",
+      "dept": "Finance",
+      "icon": "landmark"
+    },
+    {
+      "name": "Controller",
+      "dept": "Finance",
+      "icon": "landmark"
+    },
+    {
+      "name": "Developer",
+      "dept": "Engineering",
+      "icon": "code-xml"
+    },
+    {
+      "name": "QA lead",
+      "dept": "Engineering",
+      "icon": "code-xml"
+    },
+    {
+      "name": "Designer",
+      "dept": "Engineering",
+      "icon": "code-xml"
+    },
+    {
+      "name": "Engineer",
+      "dept": "Engineering",
+      "icon": "code-xml"
+    },
+    {
+      "name": "HR manager",
+      "dept": "People",
+      "icon": "users"
+    },
+    {
+      "name": "Recruiter",
+      "dept": "People",
+      "icon": "users"
+    },
+    {
+      "name": "HR partner",
+      "dept": "People",
+      "icon": "users"
+    },
+    {
+      "name": "HR intern",
+      "dept": "People",
+      "icon": "users"
+    },
+    {
+      "name": "Coordinator",
+      "dept": "Operations",
+      "icon": "boxes"
+    },
+    {
+      "name": "Planner",
+      "dept": "Operations",
+      "icon": "boxes"
+    },
+    {
+      "name": "Team lead",
+      "dept": "Operations",
+      "icon": "boxes"
+    },
+    {
+      "name": "Analyst",
+      "dept": "Operations",
+      "icon": "boxes"
+    }
+  ],
+  "services": [
+    "Payroll",
+    "Invoices",
+    "Projects",
+    "Releases",
+    "HR records",
+    "Hiring",
+    "Reports",
+    "Inventory"
+  ],
+  "permissions": [
+    {
+      "id": "P001",
+      "role": "Accountant",
+      "service": "Payroll",
+      "action": "edit",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "P002",
+      "role": "Accountant",
+      "service": "Invoices",
+      "action": "read",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "P003",
+      "role": "Payroll officer",
+      "service": "Payroll",
+      "action": "read",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "P004",
+      "role": "Payroll officer",
+      "service": "Invoices",
+      "action": "approve",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "P005",
+      "role": "Treasurer",
+      "service": "Payroll",
+      "action": "edit",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "P006",
+      "role": "Treasurer",
+      "service": "Invoices",
+      "action": "read",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "P007",
+      "role": "Controller",
+      "service": "Payroll",
+      "action": "read",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "P008",
+      "role": "Controller",
+      "service": "Invoices",
+      "action": "read",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "P009",
+      "role": "Developer",
+      "service": "Projects",
+      "action": "edit",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "P010",
+      "role": "Developer",
+      "service": "Releases",
+      "action": "read",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "P011",
+      "role": "QA lead",
+      "service": "Projects",
+      "action": "read",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "P012",
+      "role": "QA lead",
+      "service": "Releases",
+      "action": "approve",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "P013",
+      "role": "Designer",
+      "service": "Projects",
+      "action": "edit",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "P014",
+      "role": "Designer",
+      "service": "Releases",
+      "action": "read",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "P015",
+      "role": "Engineer",
+      "service": "Projects",
+      "action": "read",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "P016",
+      "role": "Engineer",
+      "service": "Releases",
+      "action": "read",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "P017",
+      "role": "HR manager",
+      "service": "HR records",
+      "action": "edit",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "P018",
+      "role": "HR manager",
+      "service": "Hiring",
+      "action": "read",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "P019",
+      "role": "Recruiter",
+      "service": "HR records",
+      "action": "read",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "P020",
+      "role": "Recruiter",
+      "service": "Hiring",
+      "action": "approve",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "P021",
+      "role": "HR partner",
+      "service": "HR records",
+      "action": "edit",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "P022",
+      "role": "HR partner",
+      "service": "Hiring",
+      "action": "read",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "P023",
+      "role": "HR intern",
+      "service": "HR records",
+      "action": "read",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "P024",
+      "role": "HR intern",
+      "service": "Hiring",
+      "action": "read",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "P025",
+      "role": "Coordinator",
+      "service": "Reports",
+      "action": "edit",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "P026",
+      "role": "Coordinator",
+      "service": "Inventory",
+      "action": "read",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "P027",
+      "role": "Planner",
+      "service": "Reports",
+      "action": "read",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "P028",
+      "role": "Planner",
+      "service": "Inventory",
+      "action": "approve",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "P029",
+      "role": "Team lead",
+      "service": "Reports",
+      "action": "edit",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "P030",
+      "role": "Team lead",
+      "service": "Inventory",
+      "action": "read",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "P031",
+      "role": "Analyst",
+      "service": "Reports",
+      "action": "read",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "P032",
+      "role": "Analyst",
+      "service": "Inventory",
+      "action": "read",
+      "approved": true,
+      "current": true,
+      "weight": 0
+    },
+    {
+      "id": "V01",
+      "role": "Team lead",
+      "service": "Invoices",
+      "action": "approve",
+      "approved": false,
+      "current": true,
+      "weight": 8
+    },
+    {
+      "id": "V02",
+      "role": "QA lead",
+      "service": "HR records",
+      "action": "export",
+      "approved": false,
+      "current": true,
+      "weight": 8
+    },
+    {
+      "id": "V03",
+      "role": "Payroll officer",
+      "service": "Releases",
+      "action": "read",
+      "approved": false,
+      "current": true,
+      "weight": 5
+    },
+    {
+      "id": "V04",
+      "role": "Controller",
+      "service": "Releases",
+      "action": "edit",
+      "approved": false,
+      "current": true,
+      "weight": 10
+    },
+    {
+      "id": "V05",
+      "role": "HR partner",
+      "service": "Reports",
+      "action": "edit",
+      "approved": false,
+      "current": true,
+      "weight": 5
+    },
+    {
+      "id": "V06",
+      "role": "Analyst",
+      "service": "HR records",
+      "action": "read",
+      "approved": false,
+      "current": true,
+      "weight": 2
+    },
+    {
+      "id": "V07",
+      "role": "Treasurer",
+      "service": "HR records",
+      "action": "approve",
+      "approved": false,
+      "current": true,
+      "weight": 2
+    },
+    {
+      "id": "V08",
+      "role": "Planner",
+      "service": "HR records",
+      "action": "approve",
+      "approved": false,
+      "current": true,
+      "weight": 10
+    }
+  ],
+  "tasks": [
+    {
+      "name": "Accountant · Payroll review",
+      "needs": [
+        "P001",
+        "P002"
+      ],
+      "mandatory": true
+    },
+    {
+      "name": "Payroll officer · Invoices review",
+      "needs": [
+        "P003",
+        "P004"
+      ],
+      "mandatory": true
+    },
+    {
+      "name": "Treasurer · Payroll review",
+      "needs": [
+        "P005",
+        "P006"
+      ],
+      "mandatory": true
+    },
+    {
+      "name": "Controller · Invoices review",
+      "needs": [
+        "P007",
+        "P008"
+      ],
+      "mandatory": false
+    },
+    {
+      "name": "Developer · Projects review",
+      "needs": [
+        "P009",
+        "P010"
+      ],
+      "mandatory": true
+    },
+    {
+      "name": "QA lead · Releases review",
+      "needs": [
+        "P011",
+        "P012"
+      ],
+      "mandatory": true
+    },
+    {
+      "name": "Designer · Projects review",
+      "needs": [
+        "P013",
+        "P014"
+      ],
+      "mandatory": true
+    },
+    {
+      "name": "Engineer · Releases review",
+      "needs": [
+        "P015",
+        "P016"
+      ],
+      "mandatory": false
+    },
+    {
+      "name": "HR manager · HR records review",
+      "needs": [
+        "P017",
+        "P018"
+      ],
+      "mandatory": true
+    },
+    {
+      "name": "Recruiter · Hiring review",
+      "needs": [
+        "P019",
+        "P020"
+      ],
+      "mandatory": true
+    },
+    {
+      "name": "HR partner · HR records review",
+      "needs": [
+        "P021",
+        "P022"
+      ],
+      "mandatory": true
+    },
+    {
+      "name": "HR intern · Hiring review",
+      "needs": [
+        "P023",
+        "P024"
+      ],
+      "mandatory": false
+    },
+    {
+      "name": "Coordinator · Reports review",
+      "needs": [
+        "P025",
+        "P026"
+      ],
+      "mandatory": true
+    },
+    {
+      "name": "Planner · Inventory review",
+      "needs": [
+        "P027",
+        "P028"
+      ],
+      "mandatory": true
+    },
+    {
+      "name": "Team lead · Reports review",
+      "needs": [
+        "P029",
+        "P030"
+      ],
+      "mandatory": true
+    },
+    {
+      "name": "Analyst · Inventory review",
+      "needs": [
+        "P031",
+        "P032"
+      ],
+      "mandatory": false
+    }
+  ],
+  "controls": [
+    {
+      "id": "C01",
+      "name": "Invoices · Team lead approve",
+      "cost": 2500,
+      "removes": [
+        "V01"
+      ]
+    },
+    {
+      "id": "C02",
+      "name": "HR records · QA lead export",
+      "cost": 4500,
+      "removes": [
+        "V02"
+      ]
+    },
+    {
+      "id": "C03",
+      "name": "Releases · Payroll officer read",
+      "cost": 5500,
+      "removes": [
+        "V03"
+      ]
+    },
+    {
+      "id": "C04",
+      "name": "Releases · Controller edit",
+      "cost": 4000,
+      "removes": [
+        "V04"
+      ]
+    },
+    {
+      "id": "C05",
+      "name": "Reports · HR partner edit",
+      "cost": 1500,
+      "removes": [
+        "V05"
+      ]
+    },
+    {
+      "id": "C06",
+      "name": "HR records · Analyst read",
+      "cost": 4500,
+      "removes": [
+        "V06"
+      ]
+    },
+    {
+      "id": "C07",
+      "name": "HR records · Treasurer approve",
+      "cost": 4000,
+      "removes": [
+        "V07"
+      ]
+    },
+    {
+      "id": "C08",
+      "name": "HR records · Planner approve",
+      "cost": 6000,
+      "removes": [
+        "V08"
+      ]
+    },
+    {
+      "id": "C09",
+      "name": "Invoices + HR records access review",
+      "cost": 3000,
+      "removes": [
+        "V01",
+        "V08"
+      ]
+    },
+    {
+      "id": "C10",
+      "name": "HR records + Invoices access review",
+      "cost": 5500,
+      "removes": [
+        "V02",
+        "V01"
+      ]
+    },
+    {
+      "id": "C11",
+      "name": "Broad access reset · Controller",
+      "cost": 1500,
+      "removes": [
+        "V03",
+        "V04",
+        "P007"
+      ]
+    },
+    {
+      "id": "C12",
+      "name": "Broad access reset · Accountant",
+      "cost": 1500,
+      "removes": [
+        "V04",
+        "V08",
+        "P001"
+      ]
+    }
+  ]
+}
